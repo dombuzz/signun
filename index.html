@@ -13,7 +13,7 @@ button{font:600 15px sans-serif;color:#fff;border:0;border-radius:14px;backgroun
 #msg{position:fixed;left:0;right:0;top:14%;text-align:center;font-size:16px;color:#ffe9a8;transition:opacity .2s}
 #warn{position:fixed;left:0;right:0;top:5%;text-align:center;font-size:13px;opacity:.85;color:#ffb36b}
 body.dt #pad{display:none!important}.dt-only{display:none}body.dt .dt-only{display:inline}body.dt .to{display:none}
-#pbtn,#cbtn{position:fixed;right:14px;top:10px;width:40px;font-size:12px;padding:9px 0;background:rgba(20,28,55,.55)}#cbtn{right:62px;width:52px;font-size:11px}
+#pbtn,#cbtn,#fsbtn{position:fixed;right:62px;top:10px;width:40px;font-size:12px;padding:9px 0;background:rgba(20,28,55,.55)}#cbtn{right:110px;width:52px;font-size:11px}#fsbtn{z-index:99;right:14px;font-size:18px;padding:5px 0;line-height:1.2}
 #stick{position:fixed;left:0;bottom:0;width:45%;height:75%}
 #ring{position:absolute;left:28px;bottom:18px;width:140px;height:140px;border-radius:50%;background:rgba(20,28,55,.3);border:2px solid rgba(255,255,255,.5)}
 #ring span{position:absolute;font-size:13px;opacity:.7}#knob{position:absolute;left:44px;top:44px;width:52px;height:52px;border-radius:26px;background:rgba(255,255,255,.65)}
@@ -29,7 +29,7 @@ body.dt #pad{display:none!important}.dt-only{display:none}body.dt .dt-only{displ
 <div id="hud" class="t"><div id="score"></div><div id="sub"></div><div id="speed"></div><div id="msg"></div><div id="warn"></div></div>
 <div id="pad" class="t"><div id="stick"><div id="ring"><span style="left:8px;top:58px">◀</span><span style="right:8px;top:58px">▶</span><span style="left:60px;top:4px">▲</span><span style="left:60px;bottom:4px">▼</span><div id="knob"></div></div></div>
 <div id="jump" class="act">SIGL</div><div id="grab" class="act"><i class="u">▲</i><i class="d">▼</i><i class="l">◀</i><i class="r">▶</i>GRAB</div><div id="gname"></div><div id="bar"><div id="charge"></div></div></div>
-<button id="pbtn" class="t" hidden>II</button><button id="cbtn" class="t" hidden>CAM</button>
+<button id="fsbtn" aria-label="Fullscreen" hidden>⛶</button><button id="pbtn" class="t" hidden>II</button><button id="cbtn" class="t" hidden>CAM</button>
 <div id="menu" class="screen t"><h1>SIGNUN RUN 3D</h1><button id="free">Cursa libra</button><button id="watch" class="g2">Guardar</button><button id="berg" class="b2"></button><button id="gear" class="b"></button><button id="cam" class="b"></button><button id="snd" class="g"></button>
 <p><span class="to">Polesch sanester: manar · en l'aria sanester/dretg = turnar, ensi = salto anavant, engiu = salto anavos<br>Sin terra stick engiu: Switch, ensi: anavant<br>Tegnair il salt e laschar ir · tegnair Grab e strisar ensi, engiu, a sanester u a dretg<br></span><span class="dt-only">Desktop: frizzas = pilotar · Space = sigl · W/A/S/D = Grab · C = camera · P = pausa<br></span>Combo: aterraments cun trick augmentan il multiplicatur fin ×5, ina crudada al metta enavos<br><span class="to">Sura a dretga «CAM»: terza persuna u FPV<br>Guardar: l'autopilot cuorra. Tutga il visur per cursar sez. Suenter 3 s senza actiun cuorra el danovamain</span><span class="dt-only">Guardar: Il signun va sin autopilot. Ma ti sas intervegnir</span></p></div>
 <div id="pause" class="screen t"><h1>Pausa</h1><button id="resume">Cuntinuar</button><button id="m1" class="g">Menu</button></div>
